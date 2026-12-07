@@ -180,7 +180,13 @@ class Manager:
         return output
 
     def calculate_tax(self, year: int, month: int, tax_rate: float) -> float:
-        """Calculate the tax amount based on the total income from transfers."""
+        """Calculate the tax amount based on the total income from transfers.
+
+        Example:
+        -------
+            >>> manager = Manager(params)
+            >>> manager.calculate_tax(2024, 5, 0.085)
+        """
         total_income = sum(
             transfer.amount_pln
             for transfer in self.transfers
@@ -204,7 +210,13 @@ class Manager:
         return total_deposits - total_due
 
     def get_annual_balance(self, year: int) -> float:
-        """Calculate the annual balance for a given year based on transfers and bills."""
+        """Calculate the annual balance for a given year based on transfers and bills.
+
+        Example:
+        -------
+            >>> manager = Manager(params)
+            >>> manager.get_annual_balance(2024)
+        """
         total_income = sum(
             transfer.amount_pln
             for transfer in self.transfers
