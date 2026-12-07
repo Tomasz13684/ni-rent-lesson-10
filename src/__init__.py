@@ -45,5 +45,5 @@ Highlights
 Authors
 ------
 Łukasz Kułacz - initial implementation, testing, documentation
-
+Tomasz Kowalak - Manager attributes and method docstrings (get_apartment_costs, get_debtors)
 """

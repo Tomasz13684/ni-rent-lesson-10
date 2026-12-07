@@ -143,7 +143,18 @@ class Manager:
         ]
 
     def get_debtors(self, apartment_key: str, year: int, month: int) -> List[str]:
-        """Get a list of tenant names (debtors) for a given apartment key, year, and month."""
+        """Get a list of tenant names (debtors) for a given apartment key, year, and month.
+
+        Args:
+        ----
+            apartment_key (str): Apartment key.
+            year (int): Settlement year.
+            month (int): Settlement month (1-12).
+
+        Returns:
+        -------
+            List[str]: Names of tenants with unpaid balance.
+        """
         if month < 1 or month > 12:
             raise ValueError("Month must be between 1 and 12")
         output = []
